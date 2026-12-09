@@ -1,22 +1,31 @@
-# ARSNL — Design System
+# arsnl — Design System (from Boards 1–10)
 
-Luxury Gen Z streetwear: dark, loud type, one hot accent.
-
-## Colour
-| Token | Value | Use |
+## Colour — four, no more
+| Token | Hex | Use |
 |---|---|---|
-| Ink | `#0d0b09` | Background |
-| Bone | `#f4efe6` | Light sections / text on dark |
-| Signal | `#ff4d24` | Accent, ticker, marquee, CTAs |
-| Peach | `#ffb59d` | Kickers on dark |
+| Deep Teal | `#002F41` | primary dark, tag, editorial ground |
+| Near-Black Teal | `#001E29` | page ground, header, footer |
+| Bone | `#D5D0B8` | contrast element, ticker, buttons, logo on dark |
+| White | `#FFFFFF` | light sections, type on dark |
 
-## Type
-- Display/body: Archivo (400/700/900, italic 900 for emphasis)
-- Labels: Space Mono, uppercase, wide tracking
-- Headlines: clamp() fluid sizes, tight leading (.86–.95), negative tracking
+One dark background and one light element per frame. Denim is texture,
+never a flat brand colour.
 
-## Rules
-- Full-bleed imagery, pill buttons, rounded cards (16–24px)
-- One accent colour only; bone sections break up the dark
-- Motion: scroll reveals, parallax, hover zoom; reduced-motion off switch
-- Voice: English Gen Z slang, short lines, no corporate copy
+## Typography — Helvetica Neue, three voices
+- Headlines: UPPERCASE bold ("THE FIRST COLLECTION").
+- Social voice: lowercase casual ("omw to get one more pair").
+- Labels/tags: small UPPERCASE, letter-spaced ("S M L XL XXL").
+
+## Logo
+Lowercase `arsnl`, tight tracking, always small and quiet. The l carries
+three bars — the one detail that makes it ours. Centre chest on tees,
+bottom corner on social, centred on the tag. Same size every time.
+
+## Pattern
+The dashed stitch border from the hang tag. It shows up everywhere —
+tag, label, social frames — and on the site: header rule, dashed
+buttons, route frame, FAQ dividers, about frame.
+
+## Imagery
+Moody product shots from the designer files. Nothing shouts — the
+clothes do the talking. No generated imagery.

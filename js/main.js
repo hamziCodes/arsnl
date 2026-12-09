@@ -1,5 +1,3 @@
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1,rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const menuBtn=document.getElementById('menu'),nav=document.querySelector('header nav');
 menuBtn.setAttribute('aria-expanded','false');
 menuBtn.onclick=()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open);menuBtn.textContent=open?'✕':'☰'};
